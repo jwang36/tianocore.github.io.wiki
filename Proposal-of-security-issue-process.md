@@ -1,1 +1,1 @@
-![](https://github.com/jwang36/tianocore.github.io/blob/master/security/flowchart.svg)
+[[flowchart.svg]]
