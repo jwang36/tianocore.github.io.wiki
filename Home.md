@@ -1,1 +1,1 @@
-* [Proposal of security issue process]()
+* [[Proposal of security issue process]]
