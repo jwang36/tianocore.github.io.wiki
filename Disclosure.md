@@ -1,1 +1,1 @@
-![](https://github.com/jwang36/tianocore.github.io/blob/master/security/5.dot.svg)
+![](https://github.com/jwang36/tianocore.github.io/blob/master/security/4.dot.svg)
