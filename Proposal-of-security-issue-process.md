@@ -2,5 +2,6 @@
 2. [[Triage]]
 3. [[Mitigation]]
 4. [[Embargo]]
-5. [[Exit]]
+5. [[Disclosure]]
+6. [[Exit]]
 ![](https://github.com/jwang36/tianocore.github.io/blob/master/security/flowchart.svg)
