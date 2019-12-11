@@ -1,1 +1,1 @@
-* [[Proposal of security issue process]]
+* [[Security issue process]]
